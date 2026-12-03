@@ -1,0 +1,1780 @@
+{
+  "tauplasma": {
+    "doi": "10.1038/s43587-025-00835-z",
+    "title": "Plasma p-tau217 and tau-PET predict future cognitive decline among cognitively unimpaired individuals: implications for clinical trials",
+    "authors": [
+      [
+        "Ossenkoppele",
+        "Rik"
+      ],
+      [
+        "Salvadó",
+        "Gemma"
+      ],
+      [
+        "Janelidze",
+        "Shorena"
+      ],
+      [
+        "Pichet Binette",
+        "Alexa"
+      ],
+      [
+        "Bali",
+        "Divya"
+      ],
+      [
+        "Karlsson",
+        "Linda"
+      ],
+      [
+        "Palmqvist",
+        "Sebastian"
+      ],
+      [
+        "Mattsson-Carlgren",
+        "Niklas"
+      ],
+      [
+        "Stomrud",
+        "Erik"
+      ],
+      [
+        "Therriault",
+        "Joseph"
+      ],
+      [
+        "Rahmouni",
+        "Nesrine"
+      ],
+      [
+        "Rosa-Neto",
+        "Pedro"
+      ],
+      [
+        "Coomans",
+        "Emma M."
+      ],
+      [
+        "van de Giessen",
+        "Elsmarieke"
+      ],
+      [
+        "van der Flier",
+        "Wiesje M."
+      ],
+      [
+        "Teunissen",
+        "Charlotte E."
+      ],
+      [
+        "Jonaitis",
+        "Erin M."
+      ],
+      [
+        "Johnson",
+        "Sterling C."
+      ],
+      [
+        "Villeneuve",
+        "Sylvia"
+      ],
+      [
+        "PREVENT-AD Research Group",
+        ""
+      ],
+      [
+        "Benzinger",
+        "Tammie L. S."
+      ],
+      [
+        "Schindler",
+        "Suzanne E."
+      ],
+      [
+        "Bateman",
+        "Randall J."
+      ],
+      [
+        "Doecke",
+        "James D."
+      ],
+      [
+        "Doré",
+        "Vincent"
+      ],
+      [
+        "Feizpour",
+        "Azadeh"
+      ],
+      [
+        "Masters",
+        "Colin L."
+      ],
+      [
+        "Rowe",
+        "Christopher"
+      ],
+      [
+        "Wiste",
+        "Heather J."
+      ],
+      [
+        "Petersen",
+        "Ronald C."
+      ],
+      [
+        "Jack",
+        "Clifford R."
+      ],
+      [
+        "Hansson",
+        "Oskar"
+      ]
+    ],
+    "journal": "Nature Aging",
+    "abbr": "Nat Aging",
+    "issue": "5",
+    "year": 2025,
+    "volume": "5",
+    "pages": "883-896",
+    "pmid": "40155777",
+    "pmcid": "PMC12092243",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40155777/",
+    "crossref": "https://api.crossref.org/works/10.1038/s43587-025-00835-z",
+    "checked": "2026-11-27"
+  },
+  "pacc": {
+    "doi": "10.1001/jamaneurol.2014.803",
+    "title": "The Preclinical Alzheimer Cognitive Composite: Measuring Amyloid-Related Decline",
+    "authors": [
+      [
+        "Donohue",
+        "Michael C."
+      ],
+      [
+        "Sperling",
+        "Reisa A."
+      ],
+      [
+        "Salmon",
+        "David P."
+      ],
+      [
+        "Rentz",
+        "Dorene M."
+      ],
+      [
+        "Raman",
+        "Rema"
+      ],
+      [
+        "Thomas",
+        "Ronald G."
+      ],
+      [
+        "Weiner",
+        "Michael"
+      ],
+      [
+        "Aisen",
+        "Paul S."
+      ]
+    ],
+    "journal": "JAMA Neurology",
+    "abbr": "JAMA Neurol",
+    "issue": "8",
+    "year": 2014,
+    "volume": "71",
+    "pages": "961-970",
+    "pmid": "24886908",
+    "pmcid": "PMC4439182",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24886908/",
+    "crossref": "https://api.crossref.org/works/10.1001/jamaneurol.2014.803",
+    "checked": "2026-11-27"
+  },
+  "cfi": {
+    "doi": "10.1002/alz.71505",
+    "title": "Scalable markers for early cognitive decline: Plasma p‐tau217, subjective cognitive concerns, and digital testing: Results from the A4/LEARN studies",
+    "authors": [
+      [
+        "Khorsand",
+        "Babak"
+      ],
+      [
+        "Teichrow",
+        "Devin"
+      ],
+      [
+        "Ghanbarian",
+        "Elham"
+      ],
+      [
+        "Zheng",
+        "Lukai"
+      ],
+      [
+        "Sajjadi",
+        "S. Ahmad"
+      ],
+      [
+        "Glover",
+        "Crystal M."
+      ],
+      [
+        "Grill",
+        "Joshua D."
+      ],
+      [
+        "Rabin",
+        "Laura A."
+      ],
+      [
+        "Ezzati",
+        "Ali"
+      ]
+    ],
+    "journal": "Alzheimer's & Dementia",
+    "abbr": "Alzheimers Dement",
+    "issue": "5",
+    "year": 2026,
+    "volume": "22",
+    "pages": "e71505",
+    "pmid": "42204876",
+    "pmcid": "PMC13240426",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42204876/",
+    "crossref": "https://api.crossref.org/works/10.1002/alz.71505",
+    "checked": "2026-11-27"
+  },
+  "trial": {
+    "doi": "10.1056/NEJMoa2305032",
+    "title": "Trial of Solanezumab in Preclinical Alzheimer’s Disease",
+    "authors": [
+      [
+        "Sperling",
+        "Reisa A."
+      ],
+      [
+        "Donohue",
+        "Michael C."
+      ],
+      [
+        "Raman",
+        "Rema"
+      ],
+      [
+        "Rafii",
+        "Michael S."
+      ],
+      [
+        "Johnson",
+        "Keith"
+      ],
+      [
+        "Masters",
+        "Colin L."
+      ],
+      [
+        "van Dyck",
+        "Christopher H."
+      ],
+      [
+        "Iwatsubo",
+        "Takeshi"
+      ],
+      [
+        "Marshall",
+        "Gad A."
+      ],
+      [
+        "Yaari",
+        "Roy"
+      ],
+      [
+        "Mancini",
+        "Michele"
+      ],
+      [
+        "Holdridge",
+        "Karen C."
+      ],
+      [
+        "Case",
+        "Michael"
+      ],
+      [
+        "Sims",
+        "John R."
+      ],
+      [
+        "Aisen",
+        "Paul S."
+      ]
+    ],
+    "journal": "New England Journal of Medicine",
+    "abbr": "N Engl J Med",
+    "issue": "12",
+    "year": 2023,
+    "volume": "389",
+    "pages": "1096-1107",
+    "pmid": "37458272",
+    "pmcid": "PMC10559996",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37458272/",
+    "crossref": "https://api.crossref.org/works/10.1056/NEJMoa2305032",
+    "checked": "2026-11-27"
+  },
+  "a4biom": {
+    "doi": "10.14283/jpad.2024.122",
+    "title": "Amyloid and Tau Prediction of Cognitive and Functional Decline in Unimpaired Older Individuals: Longitudinal Data from the A4 and LEARN Studies",
+    "authors": [
+      [
+        "Sperling",
+        "Reisa A."
+      ],
+      [
+        "Donohue",
+        "M.C."
+      ],
+      [
+        "Rissman",
+        "R.A."
+      ],
+      [
+        "Johnson",
+        "K.A."
+      ],
+      [
+        "Rentz",
+        "D.M."
+      ],
+      [
+        "Grill",
+        "J.D."
+      ],
+      [
+        "Heidebrink",
+        "J.L."
+      ],
+      [
+        "Jenkins",
+        "C."
+      ],
+      [
+        "Jimenez-Maggiora",
+        "G."
+      ],
+      [
+        "Langford",
+        "O."
+      ],
+      [
+        "Liu",
+        "A."
+      ],
+      [
+        "Raman",
+        "R."
+      ],
+      [
+        "Yaari",
+        "R."
+      ],
+      [
+        "Holdridge",
+        "K.C."
+      ],
+      [
+        "Sims",
+        "J.R."
+      ],
+      [
+        "Aisen",
+        "P.S."
+      ]
+    ],
+    "journal": "The Journal of Prevention of Alzheimer's Disease",
+    "abbr": "J Prev Alzheimers Dis",
+    "issue": "4",
+    "year": 2024,
+    "volume": "11",
+    "pages": "802-813",
+    "pmid": "39044488",
+    "pmcid": "PMC11266444",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39044488/",
+    "crossref": "https://api.crossref.org/works/10.14283/jpad.2024.122",
+    "checked": "2026-11-27"
+  },
+  "a4prognosis": {
+    "doi": "10.1002/dad2.70321",
+    "title": "Incremental value of plasma biomarkers in predicting clinical decline among cognitively unimpaired older adults: Results from the A4 trial",
+    "authors": [
+      [
+        "Khorsand",
+        "Babak"
+      ],
+      [
+        "Ghanbarian",
+        "Elham"
+      ],
+      [
+        "Rabin",
+        "Laura A."
+      ],
+      [
+        "Sajjadi",
+        "Seyed Ahmad"
+      ],
+      [
+        "Ezzati",
+        "Ali"
+      ]
+    ],
+    "journal": "Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring",
+    "abbr": "Alzheimers Dement (Amst)",
+    "issue": "2",
+    "year": 2026,
+    "volume": "18",
+    "pages": "e70321",
+    "pmid": "41948540",
+    "pmcid": "PMC13052122",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41948540/",
+    "crossref": "https://api.crossref.org/works/10.1002/dad2.70321",
+    "checked": "2026-11-27"
+  },
+  "tripod": {
+    "doi": "10.1136/bmj-2023-078378",
+    "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods",
+    "authors": [
+      [
+        "Collins",
+        "Gary S"
+      ],
+      [
+        "Moons",
+        "Karel G M"
+      ],
+      [
+        "Dhiman",
+        "Paula"
+      ],
+      [
+        "Riley",
+        "Richard D"
+      ],
+      [
+        "Beam",
+        "Andrew L"
+      ],
+      [
+        "Van Calster",
+        "Ben"
+      ],
+      [
+        "Ghassemi",
+        "Marzyeh"
+      ],
+      [
+        "Liu",
+        "Xiaoxuan"
+      ],
+      [
+        "Reitsma",
+        "Johannes B"
+      ],
+      [
+        "van Smeden",
+        "Maarten"
+      ],
+      [
+        "Boulesteix",
+        "Anne-Laure"
+      ],
+      [
+        "Camaradou",
+        "Jennifer Catherine"
+      ],
+      [
+        "Celi",
+        "Leo Anthony"
+      ],
+      [
+        "Denaxas",
+        "Spiros"
+      ],
+      [
+        "Denniston",
+        "Alastair K"
+      ],
+      [
+        "Glocker",
+        "Ben"
+      ],
+      [
+        "Golub",
+        "Robert M"
+      ],
+      [
+        "Harvey",
+        "Hugh"
+      ],
+      [
+        "Heinze",
+        "Georg"
+      ],
+      [
+        "Hoffman",
+        "Michael M"
+      ],
+      [
+        "Kengne",
+        "André Pascal"
+      ],
+      [
+        "Lam",
+        "Emily"
+      ],
+      [
+        "Lee",
+        "Naomi"
+      ],
+      [
+        "Loder",
+        "Elizabeth W"
+      ],
+      [
+        "Maier-Hein",
+        "Lena"
+      ],
+      [
+        "Mateen",
+        "Bilal A"
+      ],
+      [
+        "McCradden",
+        "Melissa D"
+      ],
+      [
+        "Oakden-Rayner",
+        "Lauren"
+      ],
+      [
+        "Ordish",
+        "Johan"
+      ],
+      [
+        "Parnell",
+        "Richard"
+      ],
+      [
+        "Rose",
+        "Sherri"
+      ],
+      [
+        "Singh",
+        "Karandeep"
+      ],
+      [
+        "Wynants",
+        "Laure"
+      ],
+      [
+        "Logullo",
+        "Patricia"
+      ]
+    ],
+    "journal": "BMJ",
+    "abbr": "BMJ",
+    "issue": "",
+    "year": 2024,
+    "volume": "385",
+    "pages": "e078378",
+    "pmid": "38626948",
+    "pmcid": "PMC11019967",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38626948/",
+    "crossref": "https://api.crossref.org/works/10.1136/bmj-2023-078378",
+    "checked": "2026-11-27"
+  },
+  "ipamethod": {
+    "doi": "10.1186/s41512-018-0029-2",
+    "title": "The index of prediction accuracy: an intuitive measure useful for evaluating risk prediction models",
+    "authors": [
+      [
+        "Kattan",
+        "Michael W."
+      ],
+      [
+        "Gerds",
+        "Thomas A."
+      ]
+    ],
+    "journal": "Diagnostic and Prognostic Research",
+    "abbr": "Diagn Progn Res",
+    "issue": "1",
+    "year": 2018,
+    "volume": "2",
+    "pages": "7",
+    "pmid": "31093557",
+    "pmcid": "PMC6460739",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31093557/",
+    "crossref": "https://api.crossref.org/works/10.1186/s41512-018-0029-2",
+    "checked": "2026-11-27"
+  },
+  "decision": {
+    "doi": "10.1186/1472-6947-8-53",
+    "title": "Extensions to decision curve analysis, a novel method for evaluating diagnostic tests, prediction models and molecular markers",
+    "authors": [
+      [
+        "Vickers",
+        "Andrew J"
+      ],
+      [
+        "Cronin",
+        "Angel M"
+      ],
+      [
+        "Elkin",
+        "Elena B"
+      ],
+      [
+        "Gonen",
+        "Mithat"
+      ]
+    ],
+    "journal": "BMC Medical Informatics and Decision Making",
+    "abbr": "BMC Med Inform Decis Mak",
+    "issue": "1",
+    "year": 2008,
+    "volume": "8",
+    "pages": "53",
+    "pmid": "19036144",
+    "pmcid": "PMC2611975",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19036144/",
+    "crossref": "https://api.crossref.org/works/10.1186/1472-6947-8-53",
+    "checked": "2026-11-27"
+  },
+  "unomethod": {
+    "doi": "10.1002/sim.4154",
+    "title": "On the C‐statistics for evaluating overall adequacy of risk prediction procedures with censored survival data",
+    "authors": [
+      [
+        "Uno",
+        "Hajime"
+      ],
+      [
+        "Cai",
+        "Tianxi"
+      ],
+      [
+        "Pencina",
+        "Michael J."
+      ],
+      [
+        "D'Agostino",
+        "Ralph B."
+      ],
+      [
+        "Wei",
+        "L. J."
+      ]
+    ],
+    "journal": "Statistics in Medicine",
+    "abbr": "Stat Med",
+    "issue": "10",
+    "year": 2011,
+    "volume": "30",
+    "pages": "1105-1117",
+    "pmid": "21484848",
+    "pmcid": "PMC3079915",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21484848/",
+    "crossref": "https://api.crossref.org/works/10.1002/sim.4154",
+    "checked": "2026-11-27"
+  },
+  "calmethod": {
+    "doi": "10.1186/s12916-019-1466-7",
+    "title": "Calibration: the Achilles heel of predictive analytics",
+    "authors": [
+      [
+        "On behalf of Topic Group ‘Evaluating diagnostic tests and prediction models’ of the STRATOS initiative",
+        ""
+      ],
+      [
+        "Van Calster",
+        "Ben"
+      ],
+      [
+        "McLernon",
+        "David J."
+      ],
+      [
+        "van Smeden",
+        "Maarten"
+      ],
+      [
+        "Wynants",
+        "Laure"
+      ],
+      [
+        "Steyerberg",
+        "Ewout W."
+      ]
+    ],
+    "journal": "BMC Medicine",
+    "abbr": "BMC Med",
+    "issue": "1",
+    "year": 2019,
+    "volume": "17",
+    "pages": "230",
+    "pmid": "31842878",
+    "pmcid": "PMC6912996",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31842878/",
+    "crossref": "https://api.crossref.org/works/10.1186/s12916-019-1466-7",
+    "checked": "2026-11-27"
+  },
+  "power": {
+    "doi": "10.2307/2531021",
+    "title": "Sample-Size Formula for the Proportional-Hazards Regression Model",
+    "authors": [
+      [
+        "Schoenfeld",
+        "David A."
+      ]
+    ],
+    "journal": "Biometrics",
+    "abbr": "Biometrics",
+    "issue": "2",
+    "year": 1983,
+    "volume": "39",
+    "pages": "499-503",
+    "pmid": "6354290",
+    "pmcid": null,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/6354290/",
+    "crossref": "https://api.crossref.org/works/10.2307/2531021",
+    "checked": "2026-11-27"
+  },
+  "aging1": {
+    "doi": "10.1016/j.neurobiolaging.2026.04.005",
+    "title": "Predicting future cognitive impairment in preclinical Alzheimer’s disease using amyloid PET and MRI: A multisite machine learning study",
+    "authors": [
+      [
+        "Yang",
+        "Braden"
+      ],
+      [
+        "Earnest",
+        "Tom"
+      ],
+      [
+        "Bilgel",
+        "Murat"
+      ],
+      [
+        "Albert",
+        "Marilyn S."
+      ],
+      [
+        "Johnson",
+        "Sterling C."
+      ],
+      [
+        "Davatzikos",
+        "Christos"
+      ],
+      [
+        "Erus",
+        "Guray"
+      ],
+      [
+        "Masters",
+        "Colin L."
+      ],
+      [
+        "Resnick",
+        "Susan M."
+      ],
+      [
+        "Miller",
+        "Michael I."
+      ],
+      [
+        "Bakker",
+        "Arnold"
+      ],
+      [
+        "Morris",
+        "John C."
+      ],
+      [
+        "Benzinger",
+        "Tammie L.S."
+      ],
+      [
+        "Gordon",
+        "Brian A."
+      ],
+      [
+        "Sotiras",
+        "Aristeidis"
+      ]
+    ],
+    "journal": "Neurobiology of Aging",
+    "abbr": "Neurobiol Aging",
+    "issue": "",
+    "year": 2026,
+    "volume": "165",
+    "pages": "8-23",
+    "pmid": "42033998",
+    "pmcid": null,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42033998/",
+    "crossref": "https://api.crossref.org/works/10.1016/j.neurobiolaging.2026.04.005",
+    "checked": "2026-11-27"
+  },
+  "imaging1": {
+    "doi": "10.1162/imag.a.1164",
+    "title": "Bias and generalizability of brain age prediction models: A multi-cohort evaluation with anatomical and interpretability insights",
+    "authors": [
+      [
+        "Aguzin Parrilli",
+        "Lautaro J."
+      ],
+      [
+        "Belzunce",
+        "Martin A."
+      ]
+    ],
+    "journal": "Imaging Neuroscience",
+    "abbr": "Imaging Neurosci (Camb)",
+    "issue": "",
+    "year": 2026,
+    "volume": "4",
+    "pages": "IMAG.a.1164",
+    "pmid": "41836919",
+    "pmcid": "PMC12983579",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41836919/",
+    "crossref": "https://api.crossref.org/works/10.1162/imag.a.1164",
+    "checked": "2026-11-27"
+  },
+  "bmj2": {
+    "doi": "10.1136/bmjopen-2024-092370",
+    "title": "Qualitative study exploring knowledge and attitudes towards dementia risk prediction, barriers to dementia services and service improvement recommendations with diverse populations in England",
+    "authors": [
+      [
+        "Bajwa",
+        "Rupinder"
+      ],
+      [
+        "Hanjari",
+        "Matilda"
+      ],
+      [
+        "Al-Oraibi",
+        "Amani"
+      ],
+      [
+        "Akyea",
+        "Ralph"
+      ],
+      [
+        "Brar",
+        "Manjot"
+      ],
+      [
+        "Robinson",
+        "Louise"
+      ],
+      [
+        "Stephan",
+        "Blossom C M"
+      ],
+      [
+        "Qureshi",
+        "Nadeem"
+      ],
+      [
+        "Bains",
+        "Manpreet"
+      ]
+    ],
+    "journal": "BMJ Open",
+    "abbr": "BMJ Open",
+    "issue": "5",
+    "year": 2025,
+    "volume": "15",
+    "pages": "e092370",
+    "pmid": "40447431",
+    "pmcid": "PMC12128399",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40447431/",
+    "crossref": "https://api.crossref.org/works/10.1136/bmjopen-2024-092370",
+    "checked": "2026-11-27"
+  },
+  "rotterdam": {
+    "doi": "10.1038/s41598-026-47047-y",
+    "title": "Imaging-genetics-based dementia risk prediction using deep survival neural networks in the Rotterdam Study",
+    "authors": [
+      [
+        "Yu",
+        "Jing"
+      ],
+      [
+        "Rosbergen",
+        "Mathijs T."
+      ],
+      [
+        "Wolters",
+        "Frank J."
+      ],
+      [
+        "Bron",
+        "Esther E."
+      ],
+      [
+        "Vernooij",
+        "Meike W."
+      ],
+      [
+        "Ikram",
+        "M. Arfan"
+      ],
+      [
+        "Roshchupkin",
+        "Gennady V."
+      ]
+    ],
+    "journal": "Scientific Reports",
+    "abbr": "Sci Rep",
+    "issue": "1",
+    "year": 2026,
+    "volume": "16",
+    "pages": "16787",
+    "pmid": "41957153",
+    "pmcid": "PMC13223248",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41957153/",
+    "crossref": "https://api.crossref.org/works/10.1038/s41598-026-47047-y",
+    "checked": "2026-11-27"
+  },
+  "imaging2": {
+    "doi": "10.1162/imag_a_00552",
+    "title": "Brain age identification from diffusion MRI synergistically predicts neurodegenerative disease",
+    "authors": [
+      [
+        "Gao",
+        "Chenyu"
+      ],
+      [
+        "Kim",
+        "Michael E."
+      ],
+      [
+        "Ramadass",
+        "Karthik"
+      ],
+      [
+        "Kanakaraj",
+        "Praitayini"
+      ],
+      [
+        "Krishnan",
+        "Aravind R."
+      ],
+      [
+        "Saunders",
+        "Adam M."
+      ],
+      [
+        "Newlin",
+        "Nancy R."
+      ],
+      [
+        "Lee",
+        "Ho Hin"
+      ],
+      [
+        "Yang",
+        "Qi"
+      ],
+      [
+        "Taylor",
+        "Warren D."
+      ],
+      [
+        "Boyd",
+        "Brian D."
+      ],
+      [
+        "Beason-Held",
+        "Lori L."
+      ],
+      [
+        "Resnick",
+        "Susan M."
+      ],
+      [
+        "Barnes",
+        "Lisa L."
+      ],
+      [
+        "Bennett",
+        "David A."
+      ],
+      [
+        "Albert",
+        "Marilyn S."
+      ],
+      [
+        "Van Schaik",
+        "Katherine D."
+      ],
+      [
+        "Archer",
+        "Derek B."
+      ],
+      [
+        "Hohman",
+        "Timothy J."
+      ],
+      [
+        "Jefferson",
+        "Angela L."
+      ],
+      [
+        "Išgum",
+        "Ivana"
+      ],
+      [
+        "Moyer",
+        "Daniel"
+      ],
+      [
+        "Huo",
+        "Yuankai"
+      ],
+      [
+        "Schilling",
+        "Kurt G."
+      ],
+      [
+        "Zuo",
+        "Lianrui"
+      ],
+      [
+        "Bao",
+        "Shunxing"
+      ],
+      [
+        "Mohd Khairi",
+        "Nazirah"
+      ],
+      [
+        "Li",
+        "Zhiyuan"
+      ],
+      [
+        "Davatzikos",
+        "Christos"
+      ],
+      [
+        "Landman",
+        "Bennett A."
+      ]
+    ],
+    "journal": "Imaging Neuroscience",
+    "abbr": "Imaging Neurosci (Camb)",
+    "issue": "",
+    "year": 2025,
+    "volume": "3",
+    "pages": "imag_a_00552",
+    "pmid": "40800739",
+    "pmcid": "PMC12320004",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40800739/",
+    "crossref": "https://api.crossref.org/works/10.1162/imag_a_00552",
+    "checked": "2026-11-27"
+  },
+  "aging2": {
+    "doi": "10.1016/j.neurobiolaging.2021.11.004",
+    "title": "Association of entorhinal cortical tau deposition and hippocampal synaptic density in older individuals with normal cognition and early Alzheimer's disease",
+    "authors": [
+      [
+        "Mecca",
+        "Adam P."
+      ],
+      [
+        "Chen",
+        "Ming-Kai"
+      ],
+      [
+        "O'Dell",
+        "Ryan S."
+      ],
+      [
+        "Naganawa",
+        "Mika"
+      ],
+      [
+        "Toyonaga",
+        "Takuya"
+      ],
+      [
+        "Godek",
+        "Tyler A."
+      ],
+      [
+        "Harris",
+        "Joanna E."
+      ],
+      [
+        "Bartlett",
+        "Hugh H."
+      ],
+      [
+        "Zhao",
+        "Wenzhen"
+      ],
+      [
+        "Banks",
+        "Emmie R."
+      ],
+      [
+        "Ni",
+        "Gessica S."
+      ],
+      [
+        "Rogers",
+        "Kelly"
+      ],
+      [
+        "Gallezot",
+        "Jean Dominique"
+      ],
+      [
+        "Ropchan",
+        "Jim"
+      ],
+      [
+        "Emery",
+        "Paul R."
+      ],
+      [
+        "Nabulsi",
+        "Nabeel B."
+      ],
+      [
+        "Vander Wyk",
+        "Brent C."
+      ],
+      [
+        "Arnsten",
+        "Amy F.T."
+      ],
+      [
+        "Huang",
+        "Yiyun"
+      ],
+      [
+        "Carson",
+        "Richard E."
+      ],
+      [
+        "van Dyck",
+        "Christopher H."
+      ]
+    ],
+    "journal": "Neurobiology of Aging",
+    "abbr": "Neurobiol Aging",
+    "issue": "",
+    "year": 2022,
+    "volume": "111",
+    "pages": "44-53",
+    "pmid": "34963063",
+    "pmcid": "PMC8761170",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34963063/",
+    "crossref": "https://api.crossref.org/works/10.1016/j.neurobiolaging.2021.11.004",
+    "checked": "2026-11-27"
+  },
+  "bmj1": {
+    "doi": "10.1136/bmjopen-2024-092293",
+    "title": "Advancing Alzheimer’s disease risk prediction: development and validation of a machine learning-based preclinical screening model in a cross-sectional study",
+    "authors": [
+      [
+        "Wang",
+        "Bingsheng"
+      ],
+      [
+        "Xie",
+        "Ruihan"
+      ],
+      [
+        "Qi",
+        "Wenhao"
+      ],
+      [
+        "Yao",
+        "Jiani"
+      ],
+      [
+        "Shi",
+        "Yankai"
+      ],
+      [
+        "Lou",
+        "Xiajing"
+      ],
+      [
+        "Dong",
+        "Chaoqun"
+      ],
+      [
+        "Zhu",
+        "Xiaohong"
+      ],
+      [
+        "Wang",
+        "Bing"
+      ],
+      [
+        "He",
+        "Danni"
+      ],
+      [
+        "Chen",
+        "Yanfei"
+      ],
+      [
+        "Cao",
+        "Shihua"
+      ]
+    ],
+    "journal": "BMJ Open",
+    "abbr": "BMJ Open",
+    "issue": "2",
+    "year": 2025,
+    "volume": "15",
+    "pages": "e092293",
+    "pmid": "39922598",
+    "pmcid": "PMC12107635",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39922598/",
+    "crossref": "https://api.crossref.org/works/10.1136/bmjopen-2024-092293",
+    "checked": "2026-11-27"
+  },
+  "cdr": {
+    "doi": "10.1212/wnl.43.11.2412-a",
+    "title": "The Clinical Dementia Rating (CDR): Current version and scoring rules",
+    "authors": [
+      [
+        "Morris",
+        "John C."
+      ]
+    ],
+    "journal": "Neurology",
+    "abbr": "Neurology",
+    "issue": "11",
+    "year": 1993,
+    "volume": "43",
+    "pages": "2412-2414",
+    "pmid": "8232972",
+    "pmcid": null,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8232972/",
+    "crossref": "https://api.crossref.org/works/10.1212/wnl.43.11.2412-a",
+    "checked": "2026-11-27"
+  },
+  "neural": {
+    "doi": "10.7717/peerj.6257",
+    "title": "A scalable discrete-time survival model for neural networks",
+    "authors": [
+      [
+        "Gensheimer",
+        "Michael F."
+      ],
+      [
+        "Narasimhan",
+        "Balasubramanian"
+      ]
+    ],
+    "journal": "PeerJ",
+    "abbr": "PeerJ",
+    "issue": "",
+    "year": 2019,
+    "volume": "7",
+    "pages": "e6257",
+    "pmid": "30701130",
+    "pmcid": "PMC6348952",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30701130/",
+    "crossref": "https://api.crossref.org/works/10.7717/peerj.6257",
+    "checked": "2026-11-27"
+  },
+  "riley": {
+    "doi": "10.1136/bmj.m441",
+    "title": "Calculating the sample size required for developing a clinical prediction model",
+    "authors": [
+      [
+        "Riley",
+        "Richard D"
+      ],
+      [
+        "Ensor",
+        "Joie"
+      ],
+      [
+        "Snell",
+        "Kym I E"
+      ],
+      [
+        "Harrell",
+        "Frank E"
+      ],
+      [
+        "Martin",
+        "Glen P"
+      ],
+      [
+        "Reitsma",
+        "Johannes B"
+      ],
+      [
+        "Moons",
+        "Karel G M"
+      ],
+      [
+        "Collins",
+        "Gary"
+      ],
+      [
+        "van Smeden",
+        "Maarten"
+      ]
+    ],
+    "journal": "BMJ",
+    "abbr": "BMJ",
+    "issue": "",
+    "year": 2020,
+    "volume": "",
+    "pages": "m441",
+    "pmid": "32188600",
+    "pmcid": null,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32188600/",
+    "crossref": "https://api.crossref.org/works/10.1136/bmj.m441",
+    "checked": "2026-11-27"
+  },
+  "probast": {
+    "doi": "10.1136/bmj-2024-082505",
+    "title": "PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods",
+    "authors": [
+      [
+        "Moons",
+        "Karel G M"
+      ],
+      [
+        "Damen",
+        "Johanna A A"
+      ],
+      [
+        "Kaul",
+        "Tabea"
+      ],
+      [
+        "Hooft",
+        "Lotty"
+      ],
+      [
+        "Andaur Navarro",
+        "Constanza"
+      ],
+      [
+        "Dhiman",
+        "Paula"
+      ],
+      [
+        "Beam",
+        "Andrew L"
+      ],
+      [
+        "Van Calster",
+        "Ben"
+      ],
+      [
+        "Celi",
+        "Leo Anthony"
+      ],
+      [
+        "Denaxas",
+        "Spiros"
+      ],
+      [
+        "Denniston",
+        "Alastair K"
+      ],
+      [
+        "Ghassemi",
+        "Marzyeh"
+      ],
+      [
+        "Heinze",
+        "Georg"
+      ],
+      [
+        "Kengne",
+        "André Pascal"
+      ],
+      [
+        "Maier-Hein",
+        "Lena"
+      ],
+      [
+        "Liu",
+        "Xiaoxuan"
+      ],
+      [
+        "Logullo",
+        "Patricia"
+      ],
+      [
+        "McCradden",
+        "Melissa D"
+      ],
+      [
+        "Liu",
+        "Nan"
+      ],
+      [
+        "Oakden-Rayner",
+        "Lauren"
+      ],
+      [
+        "Singh",
+        "Karandeep"
+      ],
+      [
+        "Ting",
+        "Daniel S"
+      ],
+      [
+        "Wynants",
+        "Laure"
+      ],
+      [
+        "Yang",
+        "Bada"
+      ],
+      [
+        "Reitsma",
+        "Johannes B"
+      ],
+      [
+        "Riley",
+        "Richard D"
+      ],
+      [
+        "Collins",
+        "Gary S"
+      ],
+      [
+        "van Smeden",
+        "Maarten"
+      ]
+    ],
+    "journal": "BMJ",
+    "abbr": "BMJ",
+    "issue": "",
+    "year": 2025,
+    "volume": "388",
+    "pages": "e082505",
+    "pmid": "40127903",
+    "pmcid": "PMC11931409",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40127903/",
+    "crossref": "https://api.crossref.org/works/10.1136/bmj-2024-082505",
+    "checked": "2026-11-27"
+  },
+  "ipcw": {
+    "doi": "10.1002/bimj.200610301",
+    "title": "Consistent Estimation of the Expected Brier Score in General Survival Models with Right‐Censored Event Times",
+    "authors": [
+      [
+        "Gerds",
+        "Thomas A."
+      ],
+      [
+        "Schumacher",
+        "Martin"
+      ]
+    ],
+    "journal": "Biometrical Journal",
+    "abbr": "Biom J",
+    "issue": "6",
+    "year": 2006,
+    "volume": "48",
+    "pages": "1029-1040",
+    "pmid": "17240660",
+    "pmcid": null,
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17240660/",
+    "crossref": "https://api.crossref.org/works/10.1002/bimj.200610301",
+    "checked": "2026-11-27"
+  },
+  "rileyoriginal": {
+    "doi": "10.1002/sim.7992",
+    "title": "Minimum sample size for developing a multivariable prediction model: PART II ‐ binary and time‐to‐event outcomes",
+    "authors": [
+      [
+        "Riley",
+        "Richard D"
+      ],
+      [
+        "Snell",
+        "Kym IE"
+      ],
+      [
+        "Ensor",
+        "Joie"
+      ],
+      [
+        "Burke",
+        "Danielle L"
+      ],
+      [
+        "Harrell Jr",
+        "Frank E"
+      ],
+      [
+        "Moons",
+        "Karel GM"
+      ],
+      [
+        "Collins",
+        "Gary S"
+      ]
+    ],
+    "journal": "Statistics in Medicine",
+    "abbr": "Stat Med",
+    "issue": "7",
+    "year": 2019,
+    "volume": "38",
+    "pages": "1276-1296",
+    "pmid": "30357870",
+    "pmcid": "PMC6519266",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30357870/",
+    "crossref": "https://api.crossref.org/works/10.1002/sim.7992",
+    "checked": "2026-11-27"
+  },
+  "centiloid": {
+    "doi": "10.1016/j.jalz.2014.07.003",
+    "title": "The Centiloid Project: Standardizing quantitative amyloid plaque estimation by PET",
+    "authors": [
+      [
+        "Klunk",
+        "William E."
+      ],
+      [
+        "Koeppe",
+        "Robert A."
+      ],
+      [
+        "Price",
+        "Julie C."
+      ],
+      [
+        "Benzinger",
+        "Tammie L."
+      ],
+      [
+        "Devous",
+        "Michael D."
+      ],
+      [
+        "Jagust",
+        "William J."
+      ],
+      [
+        "Johnson",
+        "Keith A."
+      ],
+      [
+        "Mathis",
+        "Chester A."
+      ],
+      [
+        "Minhas",
+        "Davneet"
+      ],
+      [
+        "Pontecorvo",
+        "Michael J."
+      ],
+      [
+        "Rowe",
+        "Christopher C."
+      ],
+      [
+        "Skovronsky",
+        "Daniel M."
+      ],
+      [
+        "Mintun",
+        "Mark A."
+      ]
+    ],
+    "journal": "Alzheimer's & Dementia",
+    "abbr": "Alzheimers Dement",
+    "issue": "1",
+    "year": 2015,
+    "volume": "11",
+    "pages": "1-15.e1-4",
+    "pmid": "25443857",
+    "pmcid": "PMC4300247",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25443857/",
+    "crossref": "https://api.crossref.org/works/10.1016/j.jalz.2014.07.003",
+    "checked": "2026-11-27"
+  },
+  "rileycorrection": {
+    "doi": "10.1002/sim.8409",
+    "title": "Correction to: Minimum sample size for developing a multivariable prediction model: Part II‐binary and time‐to‐event outcomes by Riley RD, Snell KI, Ensor J, et al.",
+    "authors": [
+      [
+        "Riley",
+        "Richard D."
+      ]
+    ],
+    "journal": "Statistics in Medicine",
+    "abbr": "Stat Med",
+    "issue": "30",
+    "year": 2019,
+    "volume": "38",
+    "pages": "5672",
+    "pmid": "31793031",
+    "pmcid": "PMC8097575",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/31793031/",
+    "crossref": "https://api.crossref.org/works/10.1002/sim.8409",
+    "checked": "2026-11-27"
+  },
+  "ants": {
+    "doi": "10.1016/j.media.2007.06.004",
+    "title": "Symmetric diffeomorphic image registration with cross-correlation: Evaluating automated labeling of elderly and neurodegenerative brain",
+    "authors": [
+      [
+        "AVANTS",
+        "B"
+      ],
+      [
+        "EPSTEIN",
+        "C"
+      ],
+      [
+        "GROSSMAN",
+        "M"
+      ],
+      [
+        "GEE",
+        "J"
+      ]
+    ],
+    "journal": "Medical Image Analysis",
+    "abbr": "Med Image Anal",
+    "issue": "1",
+    "year": 2008,
+    "volume": "12",
+    "pages": "26-41",
+    "pmid": "17659998",
+    "pmcid": "PMC2276735",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17659998/",
+    "crossref": "https://api.crossref.org/works/10.1016/j.media.2007.06.004",
+    "checked": "2026-11-27"
+  },
+  "n4": {
+    "doi": "10.1109/tmi.2010.2046908",
+    "title": "N4ITK: Improved N3 Bias Correction",
+    "authors": [
+      [
+        "Tustison",
+        "Nicholas J"
+      ],
+      [
+        "Avants",
+        "Brian B"
+      ],
+      [
+        "Cook",
+        "Philip A"
+      ],
+      [
+        "Zheng",
+        "Yuanjie"
+      ],
+      [
+        "Egan",
+        "Alexander"
+      ],
+      [
+        "Yushkevich",
+        "Paul A"
+      ],
+      [
+        "Gee",
+        "James C"
+      ]
+    ],
+    "journal": "IEEE Transactions on Medical Imaging",
+    "abbr": "IEEE Trans Med Imaging",
+    "issue": "6",
+    "year": 2010,
+    "volume": "29",
+    "pages": "1310-1320",
+    "pmid": "20378467",
+    "pmcid": "PMC3071855",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20378467/",
+    "crossref": "https://api.crossref.org/works/10.1109/tmi.2010.2046908",
+    "checked": "2026-11-27"
+  },
+  "individualrisk": {
+    "doi": "10.1186/s41512-025-00216-5",
+    "title": "Prediction models developed using artificial intelligence: similar predictive performances with highly varying predictions for individuals – an illustration in deep vein thrombosis",
+    "authors": [
+      [
+        "Yusufujiang",
+        "Maerziya"
+      ],
+      [
+        "Navarro",
+        "Constanza L Andaur"
+      ],
+      [
+        "Damen",
+        "Johanna AA"
+      ],
+      [
+        "Takada",
+        "Toshihiko"
+      ],
+      [
+        "Geersing",
+        "Geert-Jan"
+      ],
+      [
+        "Hooft",
+        "Lotty"
+      ],
+      [
+        "Schuit",
+        "Ewoud"
+      ],
+      [
+        "Moons",
+        "Karel GM"
+      ],
+      [
+        "de Jong",
+        "Valentijn MT"
+      ],
+      [
+        "van Smeden",
+        "Maarten"
+      ]
+    ],
+    "journal": "Diagnostic and Prognostic Research",
+    "abbr": "Diagn Progn Res",
+    "issue": "1",
+    "year": 2026,
+    "volume": "10",
+    "pages": "1",
+    "pmid": "41508150",
+    "pmcid": "PMC12784591",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41508150/",
+    "crossref": "https://api.crossref.org/works/10.1186/s41512-025-00216-5",
+    "checked": "2026-12-02"
+  }
+}

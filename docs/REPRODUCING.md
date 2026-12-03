@@ -1,5 +1,12 @@
 # Reproduction guide
 
+## Current reporting release — 3 December 2026
+
+Start with `analyses/prognostic_value_20261127/README.md`. Its verifier and focused
+unit tests use the standard library, with no study data. Its figure script uses
+released aggregates. Preserved statistical sources retain controlled-workspace
+requirements and must not be mistaken for turnkey public training commands.
+
 ## Level 1 — inspect this release
 
 Run `python -B check_package.py` with Python 3.11. It uses only the standard library.

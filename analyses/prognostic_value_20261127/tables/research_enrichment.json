@@ -1,0 +1,434 @@
+{
+  "illustrative_required_events_ceiling": 247,
+  "scenarios": [
+    {
+      "group": "trial_mix",
+      "fraction": 1.0,
+      "tertile_descending": null,
+      "ref": {
+        "n": 358,
+        "events3": 47,
+        "km3": 0.14041282411694367,
+        "km_ci95": [
+          0.10455071581774839,
+          0.1785292456521373
+        ],
+        "mean_predicted": 0.13879507948222133,
+        "screened_per_enrolled": 1.0
+      },
+      "aug": {
+        "n": 358,
+        "events3": 47,
+        "km3": 0.14041282411694367,
+        "km_ci95": [
+          0.10455071581774839,
+          0.1785292456521373
+        ],
+        "mean_predicted": 0.14039560262359793,
+        "screened_per_enrolled": 1.0
+      },
+      "delta_km_percentage_points": 0.0,
+      "delta_km_pointwise_ci95": [
+        0.0,
+        0.0
+      ],
+      "valid_bootstrap": 4000
+    },
+    {
+      "group": "trial_mix",
+      "fraction": 0.5,
+      "tertile_descending": null,
+      "ref": {
+        "n": 180,
+        "events3": 33,
+        "km3": 0.19422015230421297,
+        "km_ci95": [
+          0.13628934680390545,
+          0.2571082978954113
+        ],
+        "mean_predicted": 0.19789197290533025,
+        "screened_per_enrolled": 1.988888888888889
+      },
+      "aug": {
+        "n": 180,
+        "events3": 38,
+        "km3": 0.22360277784785298,
+        "km_ci95": [
+          0.16318018636720186,
+          0.2879300181192155
+        ],
+        "mean_predicted": 0.2116697725296609,
+        "screened_per_enrolled": 1.988888888888889
+      },
+      "delta_km_percentage_points": 2.9382625543640017,
+      "delta_km_pointwise_ci95": [
+        0.5151038318712164,
+        5.77300904182785
+      ],
+      "valid_bootstrap": 4000,
+      "reselected_delta_km_pointwise_ci95": [
+        -0.13048282912434414,
+        5.890374946273569
+      ],
+      "reselected_delta_km_six_scenarios_ci95": [
+        -1.087444182706445,
+        7.255240177963885
+      ]
+    },
+    {
+      "group": "trial_mix",
+      "fraction": 0.3333333333333333,
+      "tertile_descending": null,
+      "ref": {
+        "n": 122,
+        "events3": 29,
+        "km3": 0.24769550996134393,
+        "km_ci95": [
+          0.17276206513835196,
+          0.33043765386318935
+        ],
+        "mean_predicted": 0.22998915730398367,
+        "screened_per_enrolled": 2.9344262295081966
+      },
+      "aug": {
+        "n": 122,
+        "events3": 31,
+        "km3": 0.2670012340600578,
+        "km_ci95": [
+          0.18892569188893363,
+          0.3504353233830845
+        ],
+        "mean_predicted": 0.25448627839174787,
+        "screened_per_enrolled": 2.9344262295081966
+      },
+      "delta_km_percentage_points": 1.9305724098713894,
+      "delta_km_pointwise_ci95": [
+        -2.478137757294859,
+        6.4639576302962025
+      ],
+      "valid_bootstrap": 4000,
+      "reselected_delta_km_pointwise_ci95": [
+        -1.1637597246389968,
+        8.432136179098714
+      ],
+      "reselected_delta_km_six_scenarios_ci95": [
+        -2.948098721631904,
+        9.993304925311083
+      ]
+    },
+    {
+      "group": "trial_mix",
+      "fraction": 0.25,
+      "tertile_descending": null,
+      "ref": {
+        "n": 92,
+        "events3": 24,
+        "km3": 0.2696629213483144,
+        "km_ci95": [
+          0.18000000000000005,
+          0.3647098569157393
+        ],
+        "mean_predicted": 0.2525235887694713,
+        "screened_per_enrolled": 3.891304347826087
+      },
+      "aug": {
+        "n": 92,
+        "events3": 27,
+        "km3": 0.31005866592756826,
+        "km_ci95": [
+          0.2142857142857143,
+          0.4113840075880342
+        ],
+        "mean_predicted": 0.28384847086965537,
+        "screened_per_enrolled": 3.891304347826087
+      },
+      "delta_km_percentage_points": 4.039574457925388,
+      "delta_km_pointwise_ci95": [
+        -1.785075631814567,
+        10.119486708105018
+      ],
+      "valid_bootstrap": 4000,
+      "reselected_delta_km_pointwise_ci95": [
+        -0.8437181995120948,
+        11.309179248492788
+      ],
+      "reselected_delta_km_six_scenarios_ci95": [
+        -2.7949984295644112,
+        13.324193425336505
+      ]
+    },
+    {
+      "group": "placebo",
+      "fraction": 1.0,
+      "tertile_descending": null,
+      "ref": {
+        "n": 182,
+        "events3": 22,
+        "km3": 0.13307683222950983,
+        "km_ci95": [
+          0.08532414736699742,
+          0.18595353819820257
+        ],
+        "mean_predicted": 0.13967115626618518,
+        "screened_per_enrolled": 1.0,
+        "illustrative_randomized_n": 2166,
+        "illustrative_eligible_screened_n": 2166
+      },
+      "aug": {
+        "n": 182,
+        "events3": 22,
+        "km3": 0.13307683222950983,
+        "km_ci95": [
+          0.08532414736699742,
+          0.18595353819820257
+        ],
+        "mean_predicted": 0.1436250125873148,
+        "screened_per_enrolled": 1.0,
+        "illustrative_randomized_n": 2166,
+        "illustrative_eligible_screened_n": 2166
+      },
+      "delta_km_percentage_points": 0.0,
+      "delta_km_pointwise_ci95": [
+        0.0,
+        0.0
+      ],
+      "valid_bootstrap": 4000
+    },
+    {
+      "group": "placebo",
+      "fraction": 0.5,
+      "tertile_descending": null,
+      "ref": {
+        "n": 91,
+        "events3": 19,
+        "km3": 0.2274178459090539,
+        "km_ci95": [
+          0.14252460679857942,
+          0.32005521916621044
+        ],
+        "mean_predicted": 0.20033681089642263,
+        "screened_per_enrolled": 2.0,
+        "illustrative_randomized_n": 1260,
+        "illustrative_eligible_screened_n": 2520
+      },
+      "aug": {
+        "n": 91,
+        "events3": 19,
+        "km3": 0.22419303391467893,
+        "km_ci95": [
+          0.14197111874978915,
+          0.3137614460864225
+        ],
+        "mean_predicted": 0.2230171301801425,
+        "screened_per_enrolled": 2.0,
+        "illustrative_randomized_n": 1278,
+        "illustrative_eligible_screened_n": 2556
+      },
+      "delta_km_percentage_points": -0.32248119943749654,
+      "delta_km_pointwise_ci95": [
+        -4.079000921783955,
+        3.445720970691867
+      ],
+      "valid_bootstrap": 4000,
+      "reselected_delta_km_pointwise_ci95": [
+        -3.0740644250373617,
+        4.66624745822249
+      ],
+      "reselected_delta_km_six_scenarios_ci95": [
+        -4.6914892374181205,
+        6.804654425605013
+      ]
+    },
+    {
+      "group": "placebo",
+      "fraction": 0.3333333333333333,
+      "tertile_descending": null,
+      "ref": {
+        "n": 62,
+        "events3": 14,
+        "km3": 0.2497607655502393,
+        "km_ci95": [
+          0.14000000000000012,
+          0.3653846153846154
+        ],
+        "mean_predicted": 0.2330880793610473,
+        "screened_per_enrolled": 2.935483870967742,
+        "illustrative_randomized_n": 1144,
+        "illustrative_eligible_screened_n": 3359
+      },
+      "aug": {
+        "n": 62,
+        "events3": 16,
+        "km3": 0.2800127713920819,
+        "km_ci95": [
+          0.16666666666666663,
+          0.3968271756978655
+        ],
+        "mean_predicted": 0.26727421770707044,
+        "screened_per_enrolled": 2.935483870967742,
+        "illustrative_randomized_n": 1018,
+        "illustrative_eligible_screened_n": 2989
+      },
+      "delta_km_percentage_points": 3.025200584184262,
+      "delta_km_pointwise_ci95": [
+        -3.4241439141383347,
+        10.06822032045816
+      ],
+      "valid_bootstrap": 4000,
+      "reselected_delta_km_pointwise_ci95": [
+        -3.2543071953281184,
+        11.54377679636197
+      ],
+      "reselected_delta_km_six_scenarios_ci95": [
+        -5.802043823865667,
+        14.614803441310901
+      ]
+    },
+    {
+      "group": "placebo",
+      "fraction": 0.25,
+      "tertile_descending": null,
+      "ref": {
+        "n": 47,
+        "events3": 11,
+        "km3": 0.24444444444444458,
+        "km_ci95": [
+          0.125,
+          0.37142857142857144
+        ],
+        "mean_predicted": 0.25788940366231555,
+        "screened_per_enrolled": 3.872340425531915,
+        "illustrative_randomized_n": 1170,
+        "illustrative_eligible_screened_n": 4531
+      },
+      "aug": {
+        "n": 47,
+        "events3": 15,
+        "km3": 0.34772727272727266,
+        "km_ci95": [
+          0.2062137254901963,
+          0.4878048780487805
+        ],
+        "mean_predicted": 0.29733587661811567,
+        "screened_per_enrolled": 3.872340425531915,
+        "illustrative_randomized_n": 816,
+        "illustrative_eligible_screened_n": 3160
+      },
+      "delta_km_percentage_points": 10.32828282828281,
+      "delta_km_pointwise_ci95": [
+        2.0111109264452365,
+        19.8520706300813
+      ],
+      "valid_bootstrap": 4000,
+      "reselected_delta_km_pointwise_ci95": [
+        -1.1858467619337225,
+        17.360026941143932
+      ],
+      "reselected_delta_km_six_scenarios_ci95": [
+        -3.6018668831168794,
+        21.220081681552305
+      ]
+    }
+  ],
+  "tertiles": [
+    {
+      "group": "trial_mix",
+      "fraction": null,
+      "tertile_descending": 1,
+      "ref": {
+        "n": 122,
+        "events3": 29,
+        "km3": 0.24769550996134393,
+        "km_ci95": [
+          0.17276206513835196,
+          0.33043765386318935
+        ],
+        "mean_predicted": 0.22998915730398367,
+        "screened_per_enrolled": 2.9344262295081966
+      },
+      "aug": {
+        "n": 122,
+        "events3": 31,
+        "km3": 0.2670012340600578,
+        "km_ci95": [
+          0.18892569188893363,
+          0.3504353233830845
+        ],
+        "mean_predicted": 0.25448627839174787,
+        "screened_per_enrolled": 2.9344262295081966
+      },
+      "delta_km_percentage_points": 1.9305724098713894,
+      "delta_km_pointwise_ci95": [
+        -2.478137757294859,
+        6.4639576302962025
+      ],
+      "valid_bootstrap": 4000
+    },
+    {
+      "group": "trial_mix",
+      "fraction": null,
+      "tertile_descending": 2,
+      "ref": {
+        "n": 118,
+        "events3": 15,
+        "km3": 0.13876432845504993,
+        "km_ci95": [
+          0.07692095015576308,
+          0.20892689786137783
+        ],
+        "mean_predicted": 0.11672506765889765,
+        "screened_per_enrolled": 3.0338983050847457
+      },
+      "aug": {
+        "n": 118,
+        "events3": 11,
+        "km3": 0.10169103839872784,
+        "km_ci95": [
+          0.047329965068259934,
+          0.16353920515574663
+        ],
+        "mean_predicted": 0.10634972522648795,
+        "screened_per_enrolled": 3.0338983050847457
+      },
+      "delta_km_percentage_points": -3.7073290056322095,
+      "delta_km_pointwise_ci95": [
+        -9.131835682562574,
+        1.4516639907043831
+      ],
+      "valid_bootstrap": 4000
+    },
+    {
+      "group": "trial_mix",
+      "fraction": null,
+      "tertile_descending": 3,
+      "ref": {
+        "n": 118,
+        "events3": 3,
+        "km3": 0.02753246753246741,
+        "km_ci95": [
+          0.0,
+          0.061599565783146126
+        ],
+        "mean_predicted": 0.06657968881185855,
+        "screened_per_enrolled": 3.0338983050847457
+      },
+      "aug": {
+        "n": 118,
+        "events3": 5,
+        "km3": 0.04562937062937045,
+        "km_ci95": [
+          0.009615384615384581,
+          0.08661630658236694
+        ],
+        "mean_predicted": 0.05648332371804443,
+        "screened_per_enrolled": 3.0338983050847457
+      },
+      "delta_km_percentage_points": 1.8096903096903039,
+      "delta_km_pointwise_ci95": [
+        -0.10844287963249405,
+        4.656043719911306
+      ],
+      "valid_bootstrap": 4000
+    }
+  ]
+}

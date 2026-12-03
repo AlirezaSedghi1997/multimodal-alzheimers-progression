@@ -1,0 +1,292 @@
+{
+  "status": "POST_HOC_REPORTING_REEVALUATION_COMPLETED",
+  "families": [
+    1,
+    9,
+    18
+  ],
+  "performance_draws": 20000,
+  "calibration_draws": 2000,
+  "seed": 20261127,
+  "python": "3.11.15",
+  "no_cnn_training": true,
+  "aggregate_replay_checks": "original IBS, Uno C, IPA for every contrast within 1e-9",
+  "script_sha256": "527e2f5e111b41cab63a12fd14193294f35b62c32813c5d367e5497e11900f5b",
+  "full_development_uncertainty_not_estimated": true,
+  "analysis_date": "2026-11-27",
+  "public_package_date": "2026-12-03",
+  "claim_status": "POST_HOC_INTERNAL_EXPLORATORY",
+  "external_validation": false,
+  "artifact_source_hashes": [
+    {
+      "path": "executed_source/analysis.py",
+      "source_filename": "analysis.py",
+      "sha256": "41dc648b77dea413fbc3531286533756140ca808cc8177cddf14171f05174306"
+    },
+    {
+      "path": "executed_source/review_analysis.py",
+      "source_filename": "review_analysis.py",
+      "sha256": "527e2f5e111b41cab63a12fd14193294f35b62c32813c5d367e5497e11900f5b"
+    },
+    {
+      "path": "executed_source/ANALYSIS_PLAN.md",
+      "source_filename": "ANALYSIS_PLAN.md",
+      "sha256": "89289c96b3f9fff0fe1c336ff3381991166719ff6e77cd5887f6967a45111cc9"
+    },
+    {
+      "path": "executed_source/REVISION_PLAN.md",
+      "source_filename": "REVISION_PLAN.md",
+      "sha256": "18b33f77d53c189b6617cedf17b376b2abae17ae0392a4185fa61c446da41e5c"
+    },
+    {
+      "path": "review_displays.py",
+      "source_filename": "review_displays.py",
+      "sha256": "a7473d5478785837b70087e1800cc104a772b201163ec9d5c5060d0bdbc39443"
+    },
+    {
+      "path": "graphical_abstract_design.py",
+      "source_filename": "graphical_abstract_design.py",
+      "sha256": "36e66aefffbb82fed967c44f51f1e4106faa90c0c5704f049fcc9944f064fbf0"
+    },
+    {
+      "path": "tables/analysis_receipt.json",
+      "source_filename": "analysis_receipt.json",
+      "sha256": "31b5007aeea60c9e04715ec4b15938d33aff3e699ce6f9e2ae9b0c8af16beac9"
+    },
+    {
+      "path": "tables/empirical_benchmark.json",
+      "source_filename": "empirical_benchmark.json",
+      "sha256": "73e77edd9cb1a5d286d7c7a5caaad60b2243b8165329489091c279c44ae2fa1d"
+    },
+    {
+      "path": "tables/frozen_contrasts.json",
+      "source_filename": "frozen_contrasts.json",
+      "sha256": "6d5ce174c8f594c50c0bcef15b74832751ab335184f711ce4372f79f43b39bf4"
+    },
+    {
+      "path": "tables/invitation_scenarios.csv",
+      "source_filename": "invitation_scenarios.csv",
+      "sha256": "3d7e018b7abe8216e6ce72181ab4bc886168d17480b9b6fa44f2c95ed4448195"
+    },
+    {
+      "path": "tables/new_comparisons.json",
+      "source_filename": "new_comparisons.json",
+      "sha256": "313dc09341a458b6dde6ce17611ca14b9d6920bf6912310eef5591158fc1b911"
+    },
+    {
+      "path": "tables/performance.csv",
+      "source_filename": "performance.csv",
+      "sha256": "d57cb1cc9f04dd2aca2cb0af4b2df3a56a5eb8e765a32aae93b8bdfb5d64a4d8"
+    },
+    {
+      "path": "tables/research_enrichment.json",
+      "source_filename": "research_enrichment.json",
+      "sha256": "df18b58628e966e007c7a11b7a42d5a171454510b97a3884bcf4bd426209fa8f"
+    },
+    {
+      "path": "tables/review/amyloid_augmented_calibration.json",
+      "source_filename": "amyloid_augmented_calibration.json",
+      "sha256": "31c3d537077b9b60fde4063f36b5de3ea736b2d7eddf9bc2c5aa86f9e2a8f473"
+    },
+    {
+      "path": "tables/review/amyloid_image_augmented_calibration.json",
+      "source_filename": "amyloid_image_augmented_calibration.json",
+      "sha256": "66e096f1b25617064eaf37078a252f69744be7a385b70da4158668faaa1cda9e"
+    },
+    {
+      "path": "tables/review/amyloid_image_performance.json",
+      "source_filename": "amyloid_image_performance.json",
+      "sha256": "c69cac1acd50621b13d1b06c60c8b7e3040eaa034306f75787d273a7b7fe9699"
+    },
+    {
+      "path": "tables/review/amyloid_image_reference_calibration.json",
+      "source_filename": "amyloid_image_reference_calibration.json",
+      "sha256": "9828fe14696a04d69a8951f75e17d9d4f14d9fda0e9feb82bb4e443be09423eb"
+    },
+    {
+      "path": "tables/review/amyloid_performance.json",
+      "source_filename": "amyloid_performance.json",
+      "sha256": "1e301da0472fae28d224c7f83deb8cd32eed84b58a4ba6ed7193e841da96d81a"
+    },
+    {
+      "path": "tables/review/amyloid_reference_calibration.json",
+      "source_filename": "amyloid_reference_calibration.json",
+      "sha256": "03b9389ef05da41a20c425f2c303fb04f9986370831ef0e332d07afa2c3be8a7"
+    },
+    {
+      "path": "tables/review/anatomy_panel_augmented_calibration.json",
+      "source_filename": "anatomy_panel_augmented_calibration.json",
+      "sha256": "37650def0f6385b592e0b5b7ed2bd417317d5c8dda0945f7783695216b742fe3"
+    },
+    {
+      "path": "tables/review/anatomy_panel_performance.json",
+      "source_filename": "anatomy_panel_performance.json",
+      "sha256": "149a8f6b32e02f41433b002b82af59f8bc0d28a8876db55970e2fd025868a546"
+    },
+    {
+      "path": "tables/review/anatomy_panel_reference_calibration.json",
+      "source_filename": "anatomy_panel_reference_calibration.json",
+      "sha256": "cb259074ffd908b535dcc9efc784cec32426471ab6215aaeb1a4fd668af213f6"
+    },
+    {
+      "path": "tables/review/baseline.json",
+      "source_filename": "baseline.json",
+      "sha256": "f249ee876f03c37b57ea0a1da9009e8cb7467f1e39ce47d0174754a735caef1d"
+    },
+    {
+      "path": "tables/review/calibration_folds.csv",
+      "source_filename": "calibration_folds.csv",
+      "sha256": "0716efb824cf00daf87f562e9bddb4d2df81037835ca7f81afca9638d3bf7196"
+    },
+    {
+      "path": "tables/review/capacity_overlap.json",
+      "source_filename": "capacity_overlap.json",
+      "sha256": "ac83e55916561f24f03405cd4bb3c9f0c111a7a52f7f3b6f697770dc24749c06"
+    },
+    {
+      "path": "tables/review/mri_image_augmented_calibration.json",
+      "source_filename": "mri_image_augmented_calibration.json",
+      "sha256": "0081ced47ab3cdd062d0bc0c03bd85622e5b9eed5f99765aa7a299b07d97a7fc"
+    },
+    {
+      "path": "tables/review/mri_image_performance.json",
+      "source_filename": "mri_image_performance.json",
+      "sha256": "7128c9685aa20766508a96bec23bc6c04a7aeceb26f128bd745b9e5d28d2715c"
+    },
+    {
+      "path": "tables/review/mri_image_reference_calibration.json",
+      "source_filename": "mri_image_reference_calibration.json",
+      "sha256": "31c3d537077b9b60fde4063f36b5de3ea736b2d7eddf9bc2c5aa86f9e2a8f473"
+    },
+    {
+      "path": "tables/review/performance_current.csv",
+      "source_filename": "performance_current.csv",
+      "sha256": "f4facd13601175a8c4ecb3cd65c60711d9f4756bb8e2d9929a8ce9e23a04d587"
+    },
+    {
+      "path": "tables/review/plasma_augmented_calibration.json",
+      "source_filename": "plasma_augmented_calibration.json",
+      "sha256": "dded7b09445b5973b9b1d051503fa9fad2f27c15e8b4f5d71f840162aa321351"
+    },
+    {
+      "path": "tables/review/plasma_performance.json",
+      "source_filename": "plasma_performance.json",
+      "sha256": "3ba6d03502823c2ca9d42ac00cdf94a71312ddcc3087f1acc064ddb9e0651564"
+    },
+    {
+      "path": "tables/review/plasma_reference_calibration.json",
+      "source_filename": "plasma_reference_calibration.json",
+      "sha256": "fc9efe584185437960f889a53c0f43e0c68934f5d773ce1a40b39fc79d360d58"
+    },
+    {
+      "path": "tables/review/screening_tau_augmented_calibration.json",
+      "source_filename": "screening_tau_augmented_calibration.json",
+      "sha256": "03d2e2daea244950365692424a0536132ebd65660935181de78a976a0128729c"
+    },
+    {
+      "path": "tables/review/screening_tau_performance.json",
+      "source_filename": "screening_tau_performance.json",
+      "sha256": "7d1322f1b4795ebbbfcaad391e49915c7b98b27ed57c085f7da2fda1068ff824"
+    },
+    {
+      "path": "tables/review/screening_tau_reference_calibration.json",
+      "source_filename": "screening_tau_reference_calibration.json",
+      "sha256": "f740a77a22592f9197a2f7c920cdbc55cdb0077da9626ea830d566e79dd23d0b"
+    },
+    {
+      "path": "tables/review/selection.json",
+      "source_filename": "selection.json",
+      "sha256": "20b74a8f9968e090f615b985c32527fc1dfafeedc2cd614684ae00c6e286e4a6"
+    },
+    {
+      "path": "tables/review/tau_cox_augmented_calibration.json",
+      "source_filename": "tau_cox_augmented_calibration.json",
+      "sha256": "003c5b92319d4973f00e29caa2ef2e2ec3fa07446922cd458788f00f6263d9e1"
+    },
+    {
+      "path": "tables/review/tau_cox_performance.json",
+      "source_filename": "tau_cox_performance.json",
+      "sha256": "0aa6fda1ef95d2c1d6dea2b344a63ba5e4daeff1b493b4effafcf6cc5517376e"
+    },
+    {
+      "path": "tables/review/tau_cox_reference_calibration.json",
+      "source_filename": "tau_cox_reference_calibration.json",
+      "sha256": "c6500e1dd1e1ecf112be5f400cf002697a165b540680196c9a4194e45063006d"
+    },
+    {
+      "path": "tables/review/tau_forest_augmented_calibration.json",
+      "source_filename": "tau_forest_augmented_calibration.json",
+      "sha256": "8b88d8f96bf14ce80426b1e47551c2313d4e68b3b6e458c645a46f16fc08d3b3"
+    },
+    {
+      "path": "tables/review/tau_forest_performance.json",
+      "source_filename": "tau_forest_performance.json",
+      "sha256": "a4f912ca71a32ec194e9e676ddd046d0c23ea8f5e0f9f09cdf9b4c82446f86a3"
+    },
+    {
+      "path": "tables/review/tau_forest_reference_calibration.json",
+      "source_filename": "tau_forest_reference_calibration.json",
+      "sha256": "aebc2f6df9a74ed8bed168f9fa1e2a428fff9f6e520f2354697fe418c0f45bfd"
+    },
+    {
+      "path": "tables/review/tau_mri_augmented_calibration.json",
+      "source_filename": "tau_mri_augmented_calibration.json",
+      "sha256": "6555a2487981357742fe3ddcbc4eddd09c41a57de3323a0d5d264caeda53b02d"
+    },
+    {
+      "path": "tables/review/tau_mri_performance.json",
+      "source_filename": "tau_mri_performance.json",
+      "sha256": "d507e552a26c35111c736579c6eb05ec76649f28802f44fdb4dac0443b878f87"
+    },
+    {
+      "path": "tables/review/tau_mri_reference_calibration.json",
+      "source_filename": "tau_mri_reference_calibration.json",
+      "sha256": "5637a9e1161209249aff97e3b101fe8c876b081a7c10334625b7facc9b828546"
+    },
+    {
+      "path": "tables/tau_risk_tertiles.csv",
+      "source_filename": "tau_risk_tertiles.csv",
+      "sha256": "8c5c645b2a2abd8f3f67207cbe12fb63bd7c1525d192dfa24da0fb1ed595fd08"
+    },
+    {
+      "path": "tables/thresholds.csv",
+      "source_filename": "thresholds.csv",
+      "sha256": "7aa7dde5973eca0183431a36d6401b58463f70a61bed71f0d5d7eb7f4c417c9d"
+    },
+    {
+      "path": "figures/Figure_1.svg",
+      "source_filename": "Figure_1.svg",
+      "sha256": "612fb9c003eb29926723b3f6ddf989596b1da4ecbfc28180aef714f4cf8f1a68"
+    },
+    {
+      "path": "figures/Figure_2.svg",
+      "source_filename": "Figure_2.svg",
+      "sha256": "0c2333a4b84bf0a4f95592b39fcb09591c5a6297b771624cf9e5dff283568615"
+    },
+    {
+      "path": "figures/Figure_3.svg",
+      "source_filename": "Figure_3.svg",
+      "sha256": "d337ac745c8aeec50e15b612c567a8861c2bf11adcb3b7440b1512af23e80930"
+    },
+    {
+      "path": "figures/Figure_4.svg",
+      "source_filename": "Figure_4.svg",
+      "sha256": "5e165fcf3a7846e72ad4efcb1f1e80377625c681eee7bf0a8a19c41ac7a4769f"
+    },
+    {
+      "path": "figures/Figure_S1.svg",
+      "source_filename": "Figure_S1.svg",
+      "sha256": "e9029af81cf4d1b8cbe2c93354964904d710c24886d3e1b3a863ea88de3f7eb7"
+    },
+    {
+      "path": "figures/Graphical_abstract.svg",
+      "source_filename": "Graphical_abstract.svg",
+      "sha256": "75708b098f9b492f82cb0e2c3b754cb90cb6d30fe6026cffe7a40d758fa76a64"
+    },
+    {
+      "path": "references.json",
+      "source_filename": "bibliography_citation_metadata.json",
+      "sha256": "eae2e82d9b6615bd7625fa7540d9a275cbc1d51d9364995500056ce99f74c416"
+    }
+  ]
+}

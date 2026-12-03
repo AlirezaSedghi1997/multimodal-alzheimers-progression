@@ -1,0 +1,44 @@
+{
+  "pet": {
+    "included": 544,
+    "not_in_subset": 515,
+    "smd": {
+      "age": -0.13098995299327265,
+      "education_years": -0.164248636531414,
+      "baseline_pacc_raw": 0.13667001780589352,
+      "baseline_mmscore": 0.10610680582653217,
+      "amyloid_centiloid": -0.020546400886073353,
+      "sex_binary": -0.4816014933791589,
+      "apoe4_carrier": -0.027463221468990492,
+      "treatment_active": -0.034630389954967034
+    }
+  },
+  "plasma": {
+    "included": 696,
+    "not_in_subset": 363,
+    "smd": {
+      "age": 0.11330792690314283,
+      "education_years": 0.19441373205727228,
+      "baseline_pacc_raw": 0.2795895012819701,
+      "baseline_mmscore": 0.1651677350782039,
+      "amyloid_centiloid": 0.2799045270993475,
+      "sex_binary": 0.02315065948109478,
+      "apoe4_carrier": 0.12410506773586477,
+      "treatment_active": -0.023350964877614178
+    }
+  },
+  "tau": {
+    "included": 358,
+    "not_in_subset": 701,
+    "smd": {
+      "age": 0.08977390149947821,
+      "education_years": -0.22599281792378792,
+      "baseline_pacc_raw": -0.14947807669834323,
+      "baseline_mmscore": -0.183841207195549,
+      "amyloid_centiloid": -0.120597631774495,
+      "sex_binary": 0.07994828346413808,
+      "apoe4_carrier": -0.048204076735384654,
+      "treatment_active": 0.010346987648925322
+    }
+  }
+}

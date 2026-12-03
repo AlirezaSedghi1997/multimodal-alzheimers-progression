@@ -1,3 +1,16 @@
+# Changelog
+
+## 2026-12-03 — prognostic-value reporting release
+
+- Reorganized the overview around incremental prediction, distinguishing accuracy,
+  ranking and research invitations.
+- Added exact November sources, aggregate tables, both-arm calibration, K=9/K=18
+  uncertainty, CFI/native-MRI comparisons and vector figure sources.
+- Added standard-library aggregate/privacy regressions and version precedence.
+  Historical results, source notices and limitations are retained.
+- No participant records, scans, predictions, weights, correspondence, new CNN
+  training, external validation or new license grant.
+
 # Research update 2026-10-24
 
 ## 2026-10-25 — final-review fixed-prediction addendum

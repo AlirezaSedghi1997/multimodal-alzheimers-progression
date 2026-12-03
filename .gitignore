@@ -43,3 +43,7 @@ __pycache__/
 *.zip
 *.pdf
 *.pptx
+
+# Regenerated publication figures; frozen vector sources are tracked.
+analyses/prognostic_value_20261127/figures/*.png
+analyses/prognostic_value_20261127/figures/*.tiff

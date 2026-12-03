@@ -1,0 +1,186 @@
+{
+  "full": {
+    "n": 1059,
+    "events3": 104,
+    "events_full": 239,
+    "continuous": {
+      "age": {
+        "mean": 71.87529745042494,
+        "sd": 4.801358324397972,
+        "n": 1059
+      },
+      "education_years": {
+        "mean": 16.55996222851747,
+        "sd": 2.804759389834868,
+        "n": 1059
+      },
+      "baseline_pacc_raw": {
+        "mean": -0.25944094900849857,
+        "sd": 2.692710146711387,
+        "n": 1059
+      },
+      "baseline_mmscore": {
+        "mean": 28.751652502360717,
+        "sd": 1.2852532089352378,
+        "n": 1059
+      },
+      "amyloid_centiloid": {
+        "mean": 66.0156552407932,
+        "sd": 32.77429641532121,
+        "n": 1059
+      }
+    },
+    "binary": {
+      "sex_binary": {
+        "ones": 428,
+        "n": 1059
+      },
+      "apoe4_carrier": {
+        "ones": 626,
+        "n": 1059
+      },
+      "treatment_active": {
+        "ones": 517,
+        "n": 1059
+      }
+    }
+  },
+  "pet": {
+    "n": 544,
+    "events3": 50,
+    "events_full": 112,
+    "continuous": {
+      "age": {
+        "mean": 71.56976102941178,
+        "sd": 4.684038935907873,
+        "n": 544
+      },
+      "education_years": {
+        "mean": 16.33639705882353,
+        "sd": 2.714614746071011,
+        "n": 544
+      },
+      "baseline_pacc_raw": {
+        "mean": -0.08067751654411763,
+        "sd": 2.6179759139739907,
+        "n": 544
+      },
+      "baseline_mmscore": {
+        "mean": 28.81801470588235,
+        "sd": 1.2099826154956752,
+        "n": 544
+      },
+      "amyloid_centiloid": {
+        "mean": 65.68802408088237,
+        "sd": 32.728057234649064,
+        "n": 544
+      }
+    },
+    "binary": {
+      "sex_binary": {
+        "ones": 159,
+        "n": 544
+      },
+      "apoe4_carrier": {
+        "ones": 318,
+        "n": 544
+      },
+      "treatment_active": {
+        "ones": 261,
+        "n": 544
+      }
+    }
+  },
+  "plasma": {
+    "n": 696,
+    "events3": 69,
+    "events_full": 166,
+    "continuous": {
+      "age": {
+        "mean": 72.05948275862067,
+        "sd": 4.9134485265161665,
+        "n": 696
+      },
+      "education_years": {
+        "mean": 16.748563218390803,
+        "sd": 2.713408900395568,
+        "n": 696
+      },
+      "baseline_pacc_raw": {
+        "mean": -0.0046882183908046,
+        "sd": 2.6978224496932395,
+        "n": 696
+      },
+      "baseline_mmscore": {
+        "mean": 28.82471264367816,
+        "sd": 1.2629843283708675,
+        "n": 696
+      },
+      "amyloid_centiloid": {
+        "mean": 69.12170833333333,
+        "sd": 32.7923472502248,
+        "n": 696
+      }
+    },
+    "binary": {
+      "sex_binary": {
+        "ones": 284,
+        "n": 696
+      },
+      "apoe4_carrier": {
+        "ones": 426,
+        "n": 696
+      },
+      "treatment_active": {
+        "ones": 337,
+        "n": 696
+      }
+    }
+  },
+  "tau": {
+    "n": 358,
+    "events3": 47,
+    "events_full": 92,
+    "continuous": {
+      "age": {
+        "mean": 72.16103351955307,
+        "sd": 4.836055039038533,
+        "n": 358
+      },
+      "education_years": {
+        "mean": 16.139664804469273,
+        "sd": 2.869240307703703,
+        "n": 358
+      },
+      "baseline_pacc_raw": {
+        "mean": -0.5282291787709497,
+        "sd": 2.805145883709181,
+        "n": 358
+      },
+      "baseline_mmscore": {
+        "mean": 28.594972067039105,
+        "sd": 1.3074564758309755,
+        "n": 358
+      },
+      "amyloid_centiloid": {
+        "mean": 63.42591312849162,
+        "sd": 31.510443327902824,
+        "n": 358
+      }
+    },
+    "binary": {
+      "sex_binary": {
+        "ones": 154,
+        "n": 358
+      },
+      "apoe4_carrier": {
+        "ones": 206,
+        "n": 358
+      },
+      "treatment_active": {
+        "ones": 176,
+        "n": 358
+      }
+    }
+  }
+}

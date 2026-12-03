@@ -1,0 +1,63 @@
+{
+  "folds": [
+    {
+      "fold": 1,
+      "selected_each": 34,
+      "selected_both": 28,
+      "only_reference": 6,
+      "only_tau": 6,
+      "events_both": 6,
+      "events_reference_only": 0,
+      "events_tau_only": 3
+    },
+    {
+      "fold": 2,
+      "selected_each": 35,
+      "selected_both": 30,
+      "only_reference": 5,
+      "only_tau": 5,
+      "events_both": 3,
+      "events_reference_only": 0,
+      "events_tau_only": 1
+    },
+    {
+      "fold": 3,
+      "selected_each": 35,
+      "selected_both": 27,
+      "only_reference": 8,
+      "only_tau": 8,
+      "events_both": 8,
+      "events_reference_only": 0,
+      "events_tau_only": 0
+    },
+    {
+      "fold": 4,
+      "selected_each": 35,
+      "selected_both": 32,
+      "only_reference": 3,
+      "only_tau": 3,
+      "events_both": 9,
+      "events_reference_only": 0,
+      "events_tau_only": 0
+    },
+    {
+      "fold": 5,
+      "selected_each": 41,
+      "selected_both": 37,
+      "only_reference": 4,
+      "only_tau": 4,
+      "events_both": 7,
+      "events_reference_only": 0,
+      "events_tau_only": 1
+    }
+  ],
+  "totals": {
+    "selected_each": 180,
+    "selected_both": 154,
+    "only_reference": 26,
+    "only_tau": 26,
+    "events_both": 33,
+    "events_reference_only": 0,
+    "events_tau_only": 5
+  }
+}

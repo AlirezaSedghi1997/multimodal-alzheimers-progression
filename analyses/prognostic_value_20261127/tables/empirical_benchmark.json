@@ -1,0 +1,9 @@
+{
+  "difference_of_ipa_increments_mri_minus_centiloid_points": -1.1462515519629106,
+  "conditional_ci95": [
+    -3.556423622033527,
+    1.3860942058627037
+  ],
+  "n": 1059,
+  "label": "descriptive observed comparator, not a clinical margin"
+}

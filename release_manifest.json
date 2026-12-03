@@ -1,8 +1,8 @@
 {
-  "version": "20261025_final_review_fixed_prediction_addendum",
-  "parent_version": "20261024_post_hoc_review_analyses_v1",
-  "parent_commit": "5d9ee34845700709e4fab8ee65ace9b6f64f1504",
-  "scope": "Append-only aggregate internal sensitivities, exact executed sources and documentation; no manuscripts or restricted participant objects",
+  "version": "20261203_prognostic_value_reporting",
+  "parent_version": "20261025_final_review_fixed_prediction_addendum",
+  "parent_commit": "ef760ea0cdb3ba8addba4903f6db1bd5e6f33a69",
+  "scope": "Public source and aggregate evidence; no participant artifacts or manuscripts",
   "files": [
     {
       "path": ".gitattributes",
@@ -11,8 +11,8 @@
     },
     {
       "path": ".gitignore",
-      "sha256": "18e537bfd1f9deafd47aa31801ebc049aee1c689a873f1fedc5ae3ef106f6a11",
-      "bytes": 501
+      "sha256": "cb1aa9fb064fe23abccd97b49a9561041ed7cdbcd0545aa8ced158ecb6b0f112",
+      "bytes": 671
     },
     {
       "path": "analyses/deepreview_revision_20261024/aggregate/A01_tau_omission_robustness.json",
@@ -228,6 +228,291 @@
       "path": "analyses/final_review_20261025/verify_aggregate.py",
       "sha256": "e29c3d87fe21841d79cf6909ffc43a95bc75b8fd5b880ea4330bfbd2f7f15111",
       "bytes": 2081
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/executed_source/analysis.py",
+      "sha256": "41dc648b77dea413fbc3531286533756140ca808cc8177cddf14171f05174306",
+      "bytes": 20561
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/executed_source/ANALYSIS_PLAN.md",
+      "sha256": "89289c96b3f9fff0fe1c336ff3381991166719ff6e77cd5887f6967a45111cc9",
+      "bytes": 4414
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/executed_source/review_analysis.py",
+      "sha256": "527e2f5e111b41cab63a12fd14193294f35b62c32813c5d367e5497e11900f5b",
+      "bytes": 10888
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/executed_source/REVISION_PLAN.md",
+      "sha256": "18b33f77d53c189b6617cedf17b376b2abae17ae0392a4185fa61c446da41e5c",
+      "bytes": 3914
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/figures/Figure_1.svg",
+      "sha256": "612fb9c003eb29926723b3f6ddf989596b1da4ecbfc28180aef714f4cf8f1a68",
+      "bytes": 14812
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/figures/Figure_2.svg",
+      "sha256": "0c2333a4b84bf0a4f95592b39fcb09591c5a6297b771624cf9e5dff283568615",
+      "bytes": 34784
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/figures/Figure_3.svg",
+      "sha256": "d337ac745c8aeec50e15b612c567a8861c2bf11adcb3b7440b1512af23e80930",
+      "bytes": 108187
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/figures/Figure_4.svg",
+      "sha256": "5e165fcf3a7846e72ad4efcb1f1e80377625c681eee7bf0a8a19c41ac7a4769f",
+      "bytes": 42338
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/figures/Figure_S1.svg",
+      "sha256": "e9029af81cf4d1b8cbe2c93354964904d710c24886d3e1b3a863ea88de3f7eb7",
+      "bytes": 19383
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/figures/Graphical_abstract.svg",
+      "sha256": "75708b098f9b492f82cb0e2c3b754cb90cb6d30fe6026cffe7a40d758fa76a64",
+      "bytes": 22688
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/graphical_abstract_design.py",
+      "sha256": "36e66aefffbb82fed967c44f51f1e4106faa90c0c5704f049fcc9944f064fbf0",
+      "bytes": 5448
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/provenance.json",
+      "sha256": "a382880f83d326e801bb0b76ddec4b03637c01829f3d54ea1ddb4bbc2c0815a3",
+      "bytes": 12056
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/README.md",
+      "sha256": "6bb295c7757bc0025f7891126eca88051ff8884fe5550f7170fa98e630d6b19f",
+      "bytes": 3559
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/references.json",
+      "sha256": "eae2e82d9b6615bd7625fa7540d9a275cbc1d51d9364995500056ce99f74c416",
+      "bytes": 36118
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/review_displays.py",
+      "sha256": "a7473d5478785837b70087e1800cc104a772b201163ec9d5c5060d0bdbc39443",
+      "bytes": 9441
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/analysis_receipt.json",
+      "sha256": "31b5007aeea60c9e04715ec4b15938d33aff3e699ce6f9e2ae9b0c8af16beac9",
+      "bytes": 5337
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/empirical_benchmark.json",
+      "sha256": "73e77edd9cb1a5d286d7c7a5caaad60b2243b8165329489091c279c44ae2fa1d",
+      "bytes": 250
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/frozen_contrasts.json",
+      "sha256": "6d5ce174c8f594c50c0bcef15b74832751ab335184f711ce4372f79f43b39bf4",
+      "bytes": 29990
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/invitation_scenarios.csv",
+      "sha256": "3d7e018b7abe8216e6ce72181ab4bc886168d17480b9b6fa44f2c95ed4448195",
+      "bytes": 1856
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/new_comparisons.json",
+      "sha256": "313dc09341a458b6dde6ce17611ca14b9d6920bf6912310eef5591158fc1b911",
+      "bytes": 16008
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/performance.csv",
+      "sha256": "d57cb1cc9f04dd2aca2cb0af4b2df3a56a5eb8e765a32aae93b8bdfb5d64a4d8",
+      "bytes": 2185
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/research_enrichment.json",
+      "sha256": "df18b58628e966e007c7a11b7a42d5a171454510b97a3884bcf4bd426209fa8f",
+      "bytes": 11935
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/amyloid_augmented_calibration.json",
+      "sha256": "31c3d537077b9b60fde4063f36b5de3ea736b2d7eddf9bc2c5aa86f9e2a8f473",
+      "bytes": 9989
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/amyloid_image_augmented_calibration.json",
+      "sha256": "66e096f1b25617064eaf37078a252f69744be7a385b70da4158668faaa1cda9e",
+      "bytes": 9985
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/amyloid_image_performance.json",
+      "sha256": "c69cac1acd50621b13d1b06c60c8b7e3040eaa034306f75787d273a7b7fe9699",
+      "bytes": 2398
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/amyloid_image_reference_calibration.json",
+      "sha256": "9828fe14696a04d69a8951f75e17d9d4f14d9fda0e9feb82bb4e443be09423eb",
+      "bytes": 9987
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/amyloid_performance.json",
+      "sha256": "1e301da0472fae28d224c7f83deb8cd32eed84b58a4ba6ed7193e841da96d81a",
+      "bytes": 2404
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/amyloid_reference_calibration.json",
+      "sha256": "03b9389ef05da41a20c425f2c303fb04f9986370831ef0e332d07afa2c3be8a7",
+      "bytes": 9986
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/anatomy_panel_augmented_calibration.json",
+      "sha256": "37650def0f6385b592e0b5b7ed2bd417317d5c8dda0945f7783695216b742fe3",
+      "bytes": 9982
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/anatomy_panel_performance.json",
+      "sha256": "149a8f6b32e02f41433b002b82af59f8bc0d28a8876db55970e2fd025868a546",
+      "bytes": 2406
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/anatomy_panel_reference_calibration.json",
+      "sha256": "cb259074ffd908b535dcc9efc784cec32426471ab6215aaeb1a4fd668af213f6",
+      "bytes": 9993
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/baseline.json",
+      "sha256": "f249ee876f03c37b57ea0a1da9009e8cb7467f1e39ce47d0174754a735caef1d",
+      "bytes": 3957
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/calibration_folds.csv",
+      "sha256": "0716efb824cf00daf87f562e9bddb4d2df81037835ca7f81afca9638d3bf7196",
+      "bytes": 9734
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/capacity_overlap.json",
+      "sha256": "ac83e55916561f24f03405cd4bb3c9f0c111a7a52f7f3b6f697770dc24749c06",
+      "bytes": 1363
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/mri_image_augmented_calibration.json",
+      "sha256": "0081ced47ab3cdd062d0bc0c03bd85622e5b9eed5f99765aa7a299b07d97a7fc",
+      "bytes": 9989
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/mri_image_performance.json",
+      "sha256": "7128c9685aa20766508a96bec23bc6c04a7aeceb26f128bd745b9e5d28d2715c",
+      "bytes": 2417
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/mri_image_reference_calibration.json",
+      "sha256": "31c3d537077b9b60fde4063f36b5de3ea736b2d7eddf9bc2c5aa86f9e2a8f473",
+      "bytes": 9989
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/performance_current.csv",
+      "sha256": "f4facd13601175a8c4ecb3cd65c60711d9f4756bb8e2d9929a8ce9e23a04d587",
+      "bytes": 1403
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/plasma_augmented_calibration.json",
+      "sha256": "dded7b09445b5973b9b1d051503fa9fad2f27c15e8b4f5d71f840162aa321351",
+      "bytes": 9986
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/plasma_performance.json",
+      "sha256": "3ba6d03502823c2ca9d42ac00cdf94a71312ddcc3087f1acc064ddb9e0651564",
+      "bytes": 2403
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/plasma_reference_calibration.json",
+      "sha256": "fc9efe584185437960f889a53c0f43e0c68934f5d773ce1a40b39fc79d360d58",
+      "bytes": 9971
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/screening_tau_augmented_calibration.json",
+      "sha256": "03d2e2daea244950365692424a0536132ebd65660935181de78a976a0128729c",
+      "bytes": 9934
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/screening_tau_performance.json",
+      "sha256": "7d1322f1b4795ebbbfcaad391e49915c7b98b27ed57c085f7da2fda1068ff824",
+      "bytes": 2382
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/screening_tau_reference_calibration.json",
+      "sha256": "f740a77a22592f9197a2f7c920cdbc55cdb0077da9626ea830d566e79dd23d0b",
+      "bytes": 9963
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/selection.json",
+      "sha256": "20b74a8f9968e090f615b985c32527fc1dfafeedc2cd614684ae00c6e286e4a6",
+      "bytes": 1364
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/tau_cox_augmented_calibration.json",
+      "sha256": "003c5b92319d4973f00e29caa2ef2e2ec3fa07446922cd458788f00f6263d9e1",
+      "bytes": 9917
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/tau_cox_performance.json",
+      "sha256": "0aa6fda1ef95d2c1d6dea2b344a63ba5e4daeff1b493b4effafcf6cc5517376e",
+      "bytes": 2381
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/tau_cox_reference_calibration.json",
+      "sha256": "c6500e1dd1e1ecf112be5f400cf002697a165b540680196c9a4194e45063006d",
+      "bytes": 9959
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/tau_forest_augmented_calibration.json",
+      "sha256": "8b88d8f96bf14ce80426b1e47551c2313d4e68b3b6e458c645a46f16fc08d3b3",
+      "bytes": 9957
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/tau_forest_performance.json",
+      "sha256": "a4f912ca71a32ec194e9e676ddd046d0c23ea8f5e0f9f09cdf9b4c82446f86a3",
+      "bytes": 2385
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/tau_forest_reference_calibration.json",
+      "sha256": "aebc2f6df9a74ed8bed168f9fa1e2a428fff9f6e520f2354697fe418c0f45bfd",
+      "bytes": 9972
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/tau_mri_augmented_calibration.json",
+      "sha256": "6555a2487981357742fe3ddcbc4eddd09c41a57de3323a0d5d264caeda53b02d",
+      "bytes": 9929
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/tau_mri_performance.json",
+      "sha256": "d507e552a26c35111c736579c6eb05ec76649f28802f44fdb4dac0443b878f87",
+      "bytes": 2384
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/review/tau_mri_reference_calibration.json",
+      "sha256": "5637a9e1161209249aff97e3b101fe8c876b081a7c10334625b7facc9b828546",
+      "bytes": 9956
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/tau_risk_tertiles.csv",
+      "sha256": "8c5c645b2a2abd8f3f67207cbe12fb63bd7c1525d192dfa24da0fb1ed595fd08",
+      "bytes": 630
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/tables/thresholds.csv",
+      "sha256": "7aa7dde5973eca0183431a36d6401b58463f70a61bed71f0d5d7eb7f4c417c9d",
+      "bytes": 10880
+    },
+    {
+      "path": "analyses/prognostic_value_20261127/verify.py",
+      "sha256": "04d0a753e0d421c59fa72e64a3f652166bd80c565e8b7052239236beb0db1ca4",
+      "bytes": 4365
     },
     {
       "path": "analyses/reviewer_sensitivities_20261014/aggregate_results/absolute_concordance.json",
@@ -1401,8 +1686,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "7e8e3d3eb9a788ccb55767d8569be899686d51535e784297c02ac62ecdc19650",
-      "bytes": 3680
+      "sha256": "8eac7b21a53c8c7502c7389f76ce67040954f535dbd48d550d7e2cca5f553e91",
+      "bytes": 4309
     },
     {
       "path": "check_package.py",
@@ -1585,6 +1870,11 @@
       "bytes": 12212
     },
     {
+      "path": "docs/CURRENT_EVIDENCE.md",
+      "sha256": "9e4eeb494bfe8729e2408dfb0cfbbb42759e2fcfe63937ed63137cfe59522a15",
+      "bytes": 2081
+    },
+    {
       "path": "docs/DATA_ACCESS.md",
       "sha256": "128edc978b0b3d0961ba7a285a4beeb4baab9ebe0cc3a6a0da6a15af8a1080c3",
       "bytes": 1240
@@ -1625,6 +1915,11 @@
       "bytes": 237
     },
     {
+      "path": "docs/README_ARCHIVE_20261025.md",
+      "sha256": "a710e6812d873e93fb2a9928c85f3fe409e7e8ae6fb8e5ccfcdb081b1d154b39",
+      "bytes": 20124
+    },
+    {
       "path": "docs/RELEASE_GAPS.md",
       "sha256": "dde078d3cade3726effd28e0fba2986fec29b0db54b8f721a4ae23712919a510",
       "bytes": 2088
@@ -1641,8 +1936,8 @@
     },
     {
       "path": "docs/REPRODUCING.md",
-      "sha256": "df5429b3265b6188c4f1d52b5dc92ec22bb69df321167de9c6613bfc6d55def6",
-      "bytes": 3005
+      "sha256": "77a98369770cf7b6beea47e66751f132ade465dbef2468e6160b4b019611abe2",
+      "bytes": 3382
     },
     {
       "path": "docs/RESEARCH_UPDATE_20261014.md",
@@ -1681,8 +1976,8 @@
     },
     {
       "path": "docs/RESULTS_INDEX.md",
-      "sha256": "c29f480599f4c92dcf3b98b6bea18a36ffad184480a355b43aa6dd640bc63b01",
-      "bytes": 31828
+      "sha256": "ff871da1513fc910c49841a04c90b3c1d33fc42f1de84e209452bd4ebbbe6243",
+      "bytes": 32071
     },
     {
       "path": "docs/source_binding_audit.json",
@@ -1741,8 +2036,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "a710e6812d873e93fb2a9928c85f3fe409e7e8ae6fb8e5ccfcdb081b1d154b39",
-      "bytes": 20124
+      "sha256": "48c792020218c2649985bc0ba28eb7b939da7d2b5cab908e2f1ea697efc085c1",
+      "bytes": 7664
     },
     {
       "path": "reports/03_method_x/extension_mx7_results_limitations_FA.v1.md",
@@ -4798,6 +5093,11 @@
       "path": "tests/test_mx_science_extension_selection.py",
       "sha256": "6da783a252bd4b3b2a8de6750c8f1b3ef695d46dce68b41345430ef87a75d5e9",
       "bytes": 2722
+    },
+    {
+      "path": "tests/test_prognostic_value_release.py",
+      "sha256": "38cb9e963bf90107727c5596d069ac57360d214eebb0ebc3d12f4708782d33d1",
+      "bytes": 1698
     },
     {
       "path": "tests/thesis_statistics_v1/test_pairing.py",

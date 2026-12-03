@@ -1,5 +1,11 @@
 # Result index
 
+## Current manuscript reporting
+
+The [November analysis](../analyses/prognostic_value_20261127/README.md) supplies
+current matched comparisons and figures. Read [version precedence](CURRENT_EVIDENCE.md)
+before using historical entries below.
+
 ## 11 October 2026 addition
 
 [Aggregate statistical supplement](STATISTICAL_SUPPLEMENT.md) — post-hoc cohort audits, stronger baselines, tau multiplicity, noncognitive PACC sensitivity and sample-size scenarios.
